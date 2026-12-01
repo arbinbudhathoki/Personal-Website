@@ -19,6 +19,23 @@ const Education = () => {
             </div>
           </div>
           <div className="education-item">
+            <h3 className="education-degree">Data Engineering Bootcamp</h3>
+            <p className="education-school">Takeo</p>
+            <p className="education-gpa">Completed with Honors</p>
+            <p className="education-date">Completed: July 10, 2026</p>
+            <div className="education-coursework">
+              <p className="coursework-list">Takeo Certified Data Engineer. Awarded for completing the Data Engineering Bootcamp with honors.</p>
+            </div>
+            <div className="certificate-container">
+              <img
+                src="/data-engineering-certificate.png"
+                alt="Takeo Data Engineering Bootcamp certificate awarded to Arbin Budhathoki on July 10, 2026"
+                className="certificate-image"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div className="education-item">
             <h3 className="education-degree">Data Analyst Bootcamp</h3>
             <p className="education-school">Alex The Analyst</p>
             <p className="education-date">Completed: December 2025</p>
